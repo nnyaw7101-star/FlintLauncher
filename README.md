@@ -1,8 +1,5 @@
-<div align="center">
-
+<div align="center">                   
 <img src="logo.png" alt="FlintLauncher Logo" width="600"/>
-
-
 ### FlintLauncher : Minecraft Java Edition on Android.
 
 ![License](https://img.shields.io/badge/license-GPL--3.0-orange?style=flat-square)
